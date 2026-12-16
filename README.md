@@ -15,4 +15,4 @@ A developer who enjoys building AI agent tools and automating development work.
 ## GitHub Stats
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chanoyoung&layout=compact&hide_border=true)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chanoyoung&hide_border=true)
+![Contributions](https://ghchart.rshah.org/chanoyoung)
