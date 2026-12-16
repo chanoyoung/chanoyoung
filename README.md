@@ -2,8 +2,6 @@
 
 A developer who enjoys building AI agent tools and automating development work.
 
-- Building and refining AI coding agents
-
 ## Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
