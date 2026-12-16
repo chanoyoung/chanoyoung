@@ -12,7 +12,7 @@ A developer who enjoys building AI agent tools and automating development work.
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-6E56CF?style=flat&logo=robotframework&logoColor=white)
 
-## GitHub Stats
+## GitHub Activity
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chanoyoung&layout=compact&hide_border=true)
-![Contributions](https://ghchart.rshah.org/chanoyoung)
+![Activity Graph](https://raw.githubusercontent.com/chanoyoung/chanoyoung/output/activity-graph.svg)
