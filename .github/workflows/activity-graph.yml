@@ -21,12 +21,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install font tools
+        run: |
+          pip install fonttools
+          mkdir -p "$RUNNER_TEMP/font"
+          curl -fsSL -o "$RUNNER_TEMP/font/PatrickHand-Regular.ttf" \
+            https://github.com/google/fonts/raw/main/ofl/patrickhand/PatrickHand-Regular.ttf
       - name: Generate graph
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p dist
-          python .github/scripts/activity_graph.py "${{ github.repository_owner }}" > dist/activity-graph.svg
+          python .github/scripts/activity_graph.py "${{ github.repository_owner }}" \
+            "$RUNNER_TEMP/font/PatrickHand-Regular.ttf" > dist/activity-graph.svg
       - name: Publish to output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
